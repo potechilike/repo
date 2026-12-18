@@ -29,3 +29,27 @@ Size: 83932
 MD5sum: f326e9b9ce8851216ccfef78d3f2a537
 SHA1: 19b25f97bd3836ba1828eb5287b9d2a44a9595a7
 SHA256: 7836e6e1b051de6a758bb02d2e31161d6931b4c86e04d304065b491f6d5c9707
+
+Package: com.muse.spofipadspoof
+Name: SpofiPadSpoof
+Version: 1.0.3
+Architecture: iphoneos-arm
+Description: Spoof Spotify into iPad mode on iOS 7!
+ [Overview]
+ Spoofs the device model as iPad Air (iPad4,1) inside Spotify only, while keeping the iPhone layout. This unlocks iPad free-tier on-demand track selection in Spotify v1.8.1.
+ .
+ [Environment]
+ Works only on iOS 7.x (jailbroken, with MobileSubstrate). Fat armv7+arm64.
+ Tested on iPhone 5S (iOS 7.0.4), Spotify v1.8.1.
+ .
+ [AI Disclosure]
+ This tweak was made through vibe-coding by Muse from Meta, a generative AI. Install at your OWN RISK!
+Maintainer: Muse [AI] & potechilike <portkyouyuu@gmail.com>
+Author: Muse [AI] & potechilike
+Section: Tweaks
+Depends: mobilesubstrate
+Filename: debs/1.0.3_com.muse.spofipadspoof_iphoneos-arm.deb
+Size: 6602
+MD5sum: aa7f716af11568e554328aaeb2e03bd9
+SHA1: 970cefd4b9b6a8613812d1b71bf3beaba316493d
+SHA256: 61332a01b91d9199b174e10d9a45f7e5d848061f81223d001f1d571e41458ef1
