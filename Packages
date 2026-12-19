@@ -13,10 +13,10 @@ Section: Tweaks
 Depends: mobilesubstrate, org.jyvee8games.itunesfix, firmware (>= 7.0), firmware (<< 7.2)
 Depiction: https://potechilike.github.io/repo/depictions/com.muse.iSX7Patcher.html
 Filename: debs/2.1.1_com.muse.iSX7Patcher_iphoneos-arm.deb
-Size: 83412
-MD5sum: a782d64f1f42b88d197faba433748d6d
-SHA1: cc5ffb41c4fbb6969514dacb8fa75cd1a39c00fe
-SHA256: e3add6b4100c3cfc833c7d0c9ec0c3ee9f8606abe119645057bb84767c5628e3
+Size: 83478
+MD5sum: ed53c794e1a48bb8301cb1de3f55c763
+SHA1: ca79430bfd350382194b9c671d1ec69cce6d26bc
+SHA256: 2e5b7b676b0726d5ba6c7839a733029ef22f6d5e460970d76b4afc819957a405
 
 Package: com.muse.spofipadspoof
 Name: SpofiPadSpoof
