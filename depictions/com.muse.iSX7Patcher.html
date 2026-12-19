@@ -1,45 +1,39 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>iTunesStoreX7Patcher</title>
+<title>Add Repo Button Test</title>
 <style>
 body{font-family:Helvetica,Arial,sans-serif;background:#efeff4;margin:0;padding:10px;color:#000;font-size:14px}
 h2{color:#4c566c;font-size:16px;margin:14px 2px 6px;text-shadow:0 1px 0 #fff}
-h3{color:#4c566c;font-size:15px;margin:10px 0 4px}
 .box{background:#fff;border:1px solid #a8adb8;border-radius:8px;padding:10px 12px;margin-bottom:10px}
-.desc{border-style:dashed;background:#f7f7f7}
-.warn{background:#fff8e6;border-color:#d8c58a}
 .box p{margin:0}
-ul{margin:0;padding-left:18px}li{margin:4px 0}
-a{color:#1a4f9c;text-decoration:none}
-.btn{display:block;background:#fff;border:1px solid #a8adb8;border-radius:8px;padding:10px;margin-bottom:10px;color:#000;font-weight:bold}
+.btn{display:block;background:#fff;border:1px solid #a8adb8;border-radius:8px;padding:10px;margin-bottom:4px;color:#000;font-weight:bold;text-decoration:none}
 .btn img{vertical-align:middle;border-radius:6px}
 .btn span{float:right;color:#888;font-size:22px;line-height:32px}
-.links a{display:block;padding:6px 0}
+.note{color:#555;font-size:12px;margin:0 2px 12px}
 .foot{color:#555;font-size:12px;text-align:center;margin:14px 0 4px}
 </style></head>
 <body>
-<div class="box warn"><p><b>AI Disclosure:</b> This tweak was made through vibe-coding by Muse from Meta, a generative AI. It may contain serious bugs, so please install it at your OWN RISK!</p></div>
-<div class="box desc"><p>A fix for the iOS 7 iTunes Store! <b>*iTunesStoreX7 required.</b></p></div>
-<a class="btn" target="_blank" href="http://cydia.jyvee8games.org/"><img src="CydiaIcon.png" width="32" height="32"> Add Jax's Repo <span>&rsaquo;</span></a>
-<h2>Known Issues</h2>
-<div class="box">
-<h3>Won't Fix</h3>
-<ul>
-<li>App Store &ldquo;Near Me&rdquo; does not work &mdash; discontinued server-side.</li>
-<li>App Store wishlist does not work &mdash; discontinued server-side. (iTunes Store wishlist still works.)</li>
-</ul>
-<h3>Planned</h3>
-<ul>
-<li>Owned iTunes songs initially show a price instead of Purchased; tapping shows the owned/download dialog, so no double purchase occurs. Same for the preview bar's initial label.</li>
-<li>Movie detail pages, music video previews, and the audiobook Featured page may be blank (planned for v2.2.0). iBooks cannot be used yet (planned for v3.0.0).</li>
-</ul>
-</div>
-<h2>Links</h2>
-<div class="box links">
-<a href="https://github.com/potechilike/iTunesStoreX7Patcher">Source (GitHub)</a>
-<a href="https://github.com/potechilike/iTunesStoreX7Patcher/blob/main/README.md">README (English)</a>
-<a href="https://github.com/potechilike/iTunesStoreX7Patcher/blob/main/README.ja.md">README (Japanese)</a>
-</div>
+<h2>Add Repo Button Test</h2>
+<div class="box"><p>Temporary test page. Try the buttons from the top, and stop as soon as one works. Tell Muse which number worked (or what each one showed).</p></div>
+
+<a class="btn" target="_blank" href="https://cydia.saurik.com/api/share#?source=http://cydia.jyvee8games.org/" onclick="if(window.cydia){cydia.addTrivialSource('http://cydia.jyvee8games.org/');cydia.saveConfig();cydia.refreshSources();return false;}"><img src="CydiaIcon.png" width="32" height="32"> v5 Hybrid <span>&rsaquo;</span></a>
+<p class="note">Success: Jax's Repo gets added right away, or an "Install the Source" page opens.</p>
+
+<a class="btn" target="_blank" href="https://cydia.saurik.com/api/share#?source=http://cydia.jyvee8games.org/"><img src="CydiaIcon.png" width="32" height="32"> v1 Share Direct <span>&rsaquo;</span></a>
+<p class="note">Success: an "Install the Source" page opens in Cydia.</p>
+
+<a class="btn" target="_top" href="https://cydia.saurik.com/api/share#?source=http://cydia.jyvee8games.org/"><img src="CydiaIcon.png" width="32" height="32"> v6 Share Top <span>&rsaquo;</span></a>
+<p class="note">Success: same as v1, but the whole page changes.</p>
+
+<a class="btn" href="#" onclick="if(window.cydia){cydia.addTrivialSource('http://cydia.jyvee8games.org/');cydia.saveConfig();cydia.refreshSources();}else{alert('window.cydia not available');}return false;"><img src="CydiaIcon.png" width="32" height="32"> v2 JS Bridge <span>&rsaquo;</span></a>
+<p class="note">Success: repo added with no page change. An alert means this route is dead.</p>
+
+<a class="btn" target="_top" href="cydia://url/https://cydia.saurik.com/api/share#?source=http://cydia.jyvee8games.org/"><img src="CydiaIcon.png" width="32" height="32"> v4 Cydia Scheme <span>&rsaquo;</span></a>
+<p class="note">Expected to fail inside Cydia. Included just to confirm.</p>
+
+<div class="btn"><img src="CydiaIcon.png" width="32" height="32"> v3 Manual<br><span style="float:none;font-size:14px;line-height:1.4;color:#000">Sources &rarr; Edit &rarr; Add:<br>http://cydia.jyvee8games.org/</span></div>
+<p class="note">Fallback if every button fails: show the URL as text for manual entry.</p>
+
 <div class="foot">PotechiLike Cydia Repo</div>
 </body></html>
