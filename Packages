@@ -110,7 +110,7 @@ SHA256: 1669e35319a70bb246e457b693bcab85396cef22a4cf0660be15b5b1ac3e219e
 
 Package: com.muse.spofipadspoof
 Name: SpofiPadSpoof
-Version: 1.0.3
+Version: 1.0.4
 Architecture: iphoneos-arm
 Description: Spoof Spotify into iPad mode on iOS 7!
  [Overview]
@@ -125,10 +125,10 @@ Description: Spoof Spotify into iPad mode on iOS 7!
 Maintainer: Muse [AI] & potechilike <portkyouyuu@gmail.com>
 Author: Muse [AI] & potechilike
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: mobilesubstrate, firmware (>= 7.0), firmware (<< 7.2)
 Depiction: https://potechilike.github.io/repo/depictions/com.muse.spofipadspoof.html
-Filename: debs/1.0.3_com.muse.spofipadspoof_iphoneos-arm.deb
-Size: 6602
-MD5sum: aa7f716af11568e554328aaeb2e03bd9
-SHA1: 970cefd4b9b6a8613812d1b71bf3beaba316493d
-SHA256: 61332a01b91d9199b174e10d9a45f7e5d848061f81223d001f1d571e41458ef1
+Filename: debs/1.0.4_com.muse.spofipadspoof_iphoneos-arm.deb
+Size: 6598
+MD5sum: b437c03e4fece815ccec7badba3fde4f
+SHA1: 0594802a5f5589fd294a23d312abae71cd77af38
+SHA256: bb783e12a8cce124d7feb74887d76fdbc8fcdef41ceb5a9c2dd31c5add77a409
