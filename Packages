@@ -10,13 +10,13 @@ Description: A fix for the iOS 7 iTunes Store!
 Maintainer: Muse [AI] & potechilike <portkyouyuu@gmail.com>
 Author: Muse [AI] & potechilike <portkyouyuu@gmail.com>
 Section: Tweaks
-Depends: mobilesubstrate, org.jyvee8games.itunesfix
+Depends: mobilesubstrate, org.jyvee8games.itunesfix, firmware (>= 7.0), firmware (<< 7.2)
 Depiction: https://potechilike.github.io/repo/depictions/com.muse.iSX7Patcher.html
 Filename: debs/2.1.1_com.muse.iSX7Patcher_iphoneos-arm.deb
-Size: 83356
-MD5sum: 6e07d2e7241a085411ba09c135fdd363
-SHA1: a7906d9522130a679be22b2ff5c42b27ef444d2c
-SHA256: ac4b3cdb6ec9717856dd4f66eff9a36c63de8cfb10368ff15bbd51e2c779fb14
+Size: 83412
+MD5sum: a782d64f1f42b88d197faba433748d6d
+SHA1: cc5ffb41c4fbb6969514dacb8fa75cd1a39c00fe
+SHA256: e3add6b4100c3cfc833c7d0c9ec0c3ee9f8606abe119645057bb84767c5628e3
 
 Package: com.muse.spofipadspoof
 Name: SpofiPadSpoof
