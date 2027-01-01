@@ -141,6 +141,27 @@ Author: Muse [AI] & potechilike <portkyouyuu@gmail.com>
 Depiction: https://potechilike.github.io/repo/depictions/com.muse.iSX7Patcher.html
 Name: iTunesStoreX7Patcher
 
+Package: com.muse.iSX7Patcher
+Version: 2.3.0-beta2
+Architecture: iphoneos-arm
+Maintainer: Muse [AI] & potechilike <portkyouyuu@gmail.com>
+Depends: mobilesubstrate, org.jyvee8games.itunesfix, com.podpod123.gsaport, firmware (>= 7.0), firmware (<< 7.2)
+Filename: debs/2.3.0-beta2_com.muse.iSX7Patcher_iphoneos-arm.deb
+Size: 107238
+MD5sum: 1447a024ba2e78928c11433c2a4a9f85
+SHA1: c5f7d78ebcec91105f6869cd7492953e578b042f
+SHA256: aa19d3b8fe12ac8e52968f5b291e18070471a9a156a54e3c1baa209e66c630b7
+Section: System
+Description: [BETA] A fix for the iOS 7 iTunes Store!
+ Patch tweak for iTunesStoreX7 (f3ar4future / Jyvee). iOS 7.x only.
+ Requires GSAPort for sign-in.
+ GitHub: https://github.com/potechilike/iTunesStoreX7Patcher
+ .
+ [AI Disclosure] Vibe-coded by Muse from Meta (generative AI). Based on AppStoreFix by Victor Lobe (MIT).
+Author: Muse [AI] & potechilike <portkyouyuu@gmail.com>
+Depiction: https://potechilike.github.io/repo/depictions/com.muse.iSX7Patcher.html
+Name: iTunesStoreX7Patcher [BETA]
+
 Package: com.muse.spofipadspoof
 Version: 1.0.3
 Architecture: iphoneos-arm
